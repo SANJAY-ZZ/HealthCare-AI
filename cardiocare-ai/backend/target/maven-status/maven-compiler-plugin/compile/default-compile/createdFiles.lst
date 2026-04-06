@@ -1,0 +1,15 @@
+com\cardiocare\backend\prediction\PredictionController$PredictRequest.class
+com\cardiocare\backend\prediction\PredictionRepository.class
+com\cardiocare\backend\user\User.class
+com\cardiocare\backend\config\JwtService.class
+com\cardiocare\backend\auth\AuthController$RegisterReq.class
+com\cardiocare\backend\auth\AuthController.class
+com\cardiocare\backend\auth\AuthController$LoginReq.class
+com\cardiocare\backend\config\AppConfig.class
+com\cardiocare\backend\config\SecurityConfig.class
+com\cardiocare\backend\pdf\PdfService.class
+com\cardiocare\backend\BackendApplication.class
+com\cardiocare\backend\user\UserRepository.class
+com\cardiocare\backend\prediction\Prediction.class
+com\cardiocare\backend\config\SecurityConfig$1.class
+com\cardiocare\backend\prediction\PredictionController.class
